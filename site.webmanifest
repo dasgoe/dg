@@ -15,5 +15,8 @@
   ],
   "background_color": "#FFFFFF",
   "theme_color": "#FFFFFF",
-  "display": "browser"
+  "display": "browser",
+  "start_url": "/",
+  "lang": "fr-BE",
+  "description": "Oser parler néerlandais : apéros, jeux et balades à Nismes, cours en visio."
 }
