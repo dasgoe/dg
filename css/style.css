@@ -11,7 +11,6 @@
   --text-soft: #555555;
   --block-a:   #FFF2E6;
   --block-b:   #E8F0EC;
-  --orange:    #FF6700;
   --btn:       #C75000;
   --btn-hover: #A84400;
   --line:      rgba(51,51,51,.15);
@@ -151,8 +150,8 @@ section{ padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 
 /* ---------- herkenning: echte zinnen ---------- */
 .q-list{ list-style:none; margin:1.25rem 0 1.5rem; padding:0; }
-.q-list li{ font-size: var(--step-1); font-style:italic; line-height:1.45; margin-bottom:1rem; }
-.q-mark{ color: var(--btn); font-weight:700; font-style:normal; font-size:1.35em; line-height:0; position:relative; top:.06em; }
+.q-list li{ font-size: var(--step-1); line-height:1.45; margin-bottom:1rem; }
+.q-mark{ color: var(--btn); font-weight:700; font-size:1.35em; line-height:0; position:relative; top:.06em; }
 .punch{ font-weight:700; font-size: var(--step-1); margin:0; }
 
 /* ---------- aanbod: menu, één regel per formule ---------- */
@@ -160,7 +159,7 @@ section{ padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 @media (min-width: 860px){ .offer-bubble{ width:170px; } }
 .menu-name{ font-weight:700; font-size: var(--step-1); }
 .menu-price{ font-weight:700; font-size: var(--step-1); white-space:nowrap; }
-.quote-side{ margin-top:2rem; padding-left:1.25rem; border-left:3px solid var(--orange); }
+.quote-side{ margin-top:2rem; padding-left:1.25rem; border-left:2px solid var(--text); }
 .quote-side p{ font-size: var(--step-0); }
 
 .link-go{ font-size:1rem; }
@@ -187,7 +186,7 @@ section{ padding-block: clamp(3.5rem, 8vw, 6.5rem); }
   min-height:44px;
 }
 .faq-item summary::-webkit-details-marker{ display:none; }
-.faq-item summary::after{ content:"+"; font-size:1.5rem; color: var(--btn); flex-shrink:0; }
+.faq-item summary::after{ content:"+"; font-size:1.5rem; color: var(--text); flex-shrink:0; }
 .faq-item[open] summary::after{ content:"–"; }
 .faq-item p{ margin:.5rem 0 0; }
 
@@ -222,6 +221,8 @@ section{ padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .chip-n{ font-size:1.6rem; font-weight:700; }
 .chip-x{ font-size:.75rem; font-weight:700; color: var(--btn-hover); margin-top:.15rem; }
 .chips + .link-go{ margin-top:.5rem; }
+.offer-lead{ font-weight:700; margin:-.25rem 0 0; }
+.offer-info .link-go{ margin-left:.25rem; }
 .chips-empty{ color: var(--text-soft); font-size:.95rem; margin:0; }
 
 /* ---------- slot: kleurvak met ballon (bewuste uitzondering, beslist 16/12) ---------- */
