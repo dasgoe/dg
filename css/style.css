@@ -1,7 +1,7 @@
 /* ===========================================================
    DAS GOE — stijl "Eenvoud", één pagina
-   Systeemlettertype (Roboto eerst), niets te laden, geen JS.
-   Contrast: #333 op wit 12,63:1 · wit op --btn 4,59:1 (AA) ·
+   Systeemlettertype (Roboto eerst), niets te laden; enkel js/dates.js (verbergt voorbije data).
+   Contrast: #333 op wit 12,63:1 · wit op --btn 4,59:1 (AA) · --btn op --block-a 4,17:1 = te laag → --btn-hover (5,47:1) ·
    #FF6700 enkel decoratief, nooit tekst.
    =========================================================== */
 
@@ -82,7 +82,7 @@ section{ padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 /* ---------- aankondiging boven de hero (tijdelijk: na de datum weghalen) ---------- */
 .announce{ margin:0; background: var(--block-a); text-align:center; font-size:.95rem; }
 .announce a{ display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.25rem .75rem; min-height:44px; padding:.5rem 1rem; text-decoration:none; color: var(--text); }
-.announce-go{ font-weight:700; color: var(--btn); text-decoration:underline; text-underline-offset:.2em; }
+.announce-go{ font-weight:700; color: var(--btn-hover); text-decoration:underline; text-underline-offset:.2em; }
 .announce-go::after{ content:"\00a0→"; }
 
 /* ---------- knoppen ---------- */
@@ -100,7 +100,7 @@ section{ padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .btn-primary{ background: var(--btn); color:#fff; }
 .btn-primary:hover{ background: var(--btn-hover); }
 .btn-outline{ background:transparent; border-color: var(--btn); color: var(--btn); }
-.btn-outline:hover{ background: var(--block-a); }
+.btn-outline:hover{ background: var(--block-a); color: var(--btn-hover); border-color: var(--btn-hover); }
 .btn-nav{ padding: .6rem 1.1rem; font-size:.95rem; }
 .btn-row{ display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; margin-top:1.75rem; }
 
